@@ -29,11 +29,11 @@ def search_path(filename, path_env=None, recursive_env=None):
     if path_env:
         search_path_env = os.environ.get(path_env)
         if search_path_env:
-            search_paths += search_path_env.split(':')
+            search_paths += search_path_env.split(os.pathsep)
 
     search_path_env = os.environ.get('SSC_SEARCH_PATH')
     if search_path_env:
-        search_paths += search_path_env.split(':')
+        search_paths += search_path_env.split(os.pathsep)
 
     if not search_paths:
         search_paths.append(os.getcwd())
