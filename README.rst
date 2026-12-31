@@ -37,6 +37,8 @@ Example
     $ cd sample
     $ ssconvert country/preference.yaml --yaml_search_path yaml --xls_search_path xls --json_base_path json
 
+``SSC_SEARCH_PATH``、``SSC_YAML_SEARCH_PATH``、``SSC_XLS_SEARCH_PATH`` に複数のディレクトリを指定する場合は、Windows ではセミコロン (``;``)、Linux や macOS ではコロン (``:``) で区切ります。
+
 Release notes
 =============
 

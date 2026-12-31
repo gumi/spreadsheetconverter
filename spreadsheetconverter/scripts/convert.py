@@ -55,12 +55,12 @@ class ConvertCommand(object):
 
         if self.args.search_path:
             os.environ.setdefault('SSC_SEARCH_PATH',
-                                  ':'.join(self.args.search_path))
+                                  os.pathsep.join(self.args.search_path))
 
         if self.args.yaml_search_path:
             os.environ.setdefault(
                 'SSC_YAML_SEARCH_PATH',
-                ':'.join(self.args.yaml_search_path))
+                os.pathsep.join(self.args.yaml_search_path))
         if self.args.yaml_search_recursive is not None:
             os.environ.setdefault(
                 'SSC_YAML_SEARCH_RECURSIVE',
@@ -69,7 +69,7 @@ class ConvertCommand(object):
         if self.args.xls_search_path:
             os.environ.setdefault(
                 'SSC_XLS_SEARCH_PATH',
-                ':'.join(self.args.xls_search_path))
+                os.pathsep.join(self.args.xls_search_path))
         if self.args.xls_search_recursive is not None:
             os.environ.setdefault(
                 'SSC_XLS_SEARCH_RECURSIVE',
